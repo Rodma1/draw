@@ -65,7 +65,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="flow" name="问答流程">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1000" pageHeight="720" math="0" shadow="0">
+    <mxGraphModel dx="1414" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="720" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -79,124 +79,124 @@
           <mxGeometry height="2" width="910" x="45" y="92" as="geometry" />
         </mxCell>
         <mxCell id="n1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;fontSize=14;fontStyle=0;align=center;" value="&lt;b&gt;用户提问&lt;/b&gt;" vertex="1">
-          <mxGeometry height="46" width="240" x="330" y="52" as="geometry" />
+          <mxGeometry height="46" width="240" x="625" y="56" as="geometry" />
         </mxCell>
         <mxCell id="n2" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontStyle=0;align=center;" value="&lt;b&gt;接入层&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#6B7280&quot;&gt;鉴权 · 会话&lt;/font&gt;" vertex="1">
-          <mxGeometry height="48" width="240" x="330" y="118" as="geometry" />
+          <mxGeometry height="48" width="240" x="625" y="122" as="geometry" />
         </mxCell>
         <mxCell id="n3" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#00BEF2;strokeColor=#007EA8;fontSize=13;fontStyle=0;align=center;fontColor=#ffffff;" value="&lt;b&gt;分诊路由&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#ffffff&quot;&gt;判断问题归谁、是否复合&lt;/font&gt;" vertex="1">
-          <mxGeometry height="48" width="240" x="330" y="186" as="geometry" />
+          <mxGeometry height="48" width="240" x="625" y="190" as="geometry" />
         </mxCell>
         <mxCell id="n4" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontStyle=0;align=center;" value="&lt;b&gt;专家 Agent（单一问题）&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#4a5568&quot;&gt;模型自己判断：查数据 / 查文档 / 按流程&lt;/font&gt;" vertex="1">
-          <mxGeometry height="62" width="240" x="330" y="254" as="geometry" />
+          <mxGeometry height="62" width="240" x="625" y="258" as="geometry" />
         </mxCell>
         <mxCell id="n9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;fontSize=12;fontStyle=0;align=center;dashed=1;dashPattern=4 4;" value="&lt;b&gt;复合问题（如 ES + Kafka）&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#6B7280&quot;&gt;调度 Agent 拆解&lt;br&gt;as_tool 分别调专家&lt;br&gt;最后汇总成一份答案&lt;/font&gt;" vertex="1">
-          <mxGeometry height="140" width="280" x="870" y="150" as="geometry" />
+          <mxGeometry height="140" width="280" x="1070" y="154" as="geometry" />
         </mxCell>
         <mxCell id="b1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontStyle=0;align=center;" value="&lt;b&gt;调工具&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#4a5568&quot;&gt;function_tool / MCP&lt;/font&gt;" vertex="1">
-          <mxGeometry height="74" width="250" x="55" y="390" as="geometry" />
+          <mxGeometry height="74" width="250" x="350" y="394" as="geometry" />
         </mxCell>
         <mxCell id="b2" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;fontStyle=0;align=center;" value="&lt;b&gt;查知识库&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#4a5568&quot;&gt;RAG 检索&lt;/font&gt;" vertex="1">
-          <mxGeometry height="74" width="250" x="335" y="390" as="geometry" />
+          <mxGeometry height="74" width="250" x="630" y="394" as="geometry" />
         </mxCell>
         <mxCell id="b3" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;fontStyle=0;align=center;" value="&lt;b&gt;走技能&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#4a5568&quot;&gt;SKILL.md 按流程走&lt;/font&gt;" vertex="1">
-          <mxGeometry height="74" width="250" x="615" y="390" as="geometry" />
+          <mxGeometry height="74" width="250" x="910" y="394" as="geometry" />
         </mxCell>
         <mxCell id="n6" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;fontStyle=0;align=center;" value="&lt;b&gt;输出护栏&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#4a5568&quot;&gt;检查答案&lt;/font&gt;" vertex="1">
-          <mxGeometry height="46" width="240" x="330" y="505" as="geometry" />
+          <mxGeometry height="46" width="240" x="625" y="509" as="geometry" />
         </mxCell>
         <mxCell id="n7" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;fontSize=13;fontStyle=0;align=center;dashed=1;dashPattern=4 4;" value="&lt;b&gt;人在回路&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#6B7280&quot;&gt;高危操作先审批&lt;/font&gt;" vertex="1">
-          <mxGeometry height="48" width="240" x="330" y="575" as="geometry" />
+          <mxGeometry height="48" width="240" x="625" y="579" as="geometry" />
         </mxCell>
         <mxCell id="n8" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#00BEF2;strokeColor=#007EA8;fontSize=14;fontStyle=0;align=center;fontColor=#ffffff;" value="&lt;b&gt;流式返回答案&lt;/b&gt;" vertex="1">
-          <mxGeometry height="48" width="240" x="330" y="648" as="geometry" />
+          <mxGeometry height="48" width="240" x="630" y="651" as="geometry" />
         </mxCell>
         <mxCell id="a1" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=13;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="450" y="98" as="sourcePoint" />
-            <mxPoint x="450" y="118" as="targetPoint" />
+            <mxPoint x="745" y="102" as="sourcePoint" />
+            <mxPoint x="745" y="122" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a2" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=13;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="450" y="166" as="sourcePoint" />
-            <mxPoint x="450" y="186" as="targetPoint" />
+            <mxPoint x="745" y="170" as="sourcePoint" />
+            <mxPoint x="745" y="190" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a3" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=13;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="450" y="234" as="sourcePoint" />
-            <mxPoint x="450" y="254" as="targetPoint" />
+            <mxPoint x="745" y="238" as="sourcePoint" />
+            <mxPoint x="745" y="258" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a13" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;dashed=1;fontSize=11;fontColor=#6B7280;labelBackgroundColor=#ffffff;entryX=-0.014;entryY=0.443;entryDx=0;entryDy=0;entryPerimeter=0;" target="n9" value="复合问题">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="570" y="210" as="sourcePoint" />
-            <mxPoint x="690" y="210" as="targetPoint" />
+            <mxPoint x="865" y="214" as="sourcePoint" />
+            <mxPoint x="985" y="214" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a5" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=11;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="查数据">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="430" y="316" as="sourcePoint" />
-            <mxPoint x="180" y="390" as="targetPoint" />
+            <mxPoint x="725" y="320" as="sourcePoint" />
+            <mxPoint x="475" y="394" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a6" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=11;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="查文档">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="450" y="316" as="sourcePoint" />
-            <mxPoint x="450" y="390" as="targetPoint" />
+            <mxPoint x="745" y="320" as="sourcePoint" />
+            <mxPoint x="745" y="394" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a7" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=11;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="按流程">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="510" y="316" as="sourcePoint" />
-            <mxPoint x="740" y="390" as="targetPoint" />
+            <mxPoint x="805" y="320" as="sourcePoint" />
+            <mxPoint x="1035" y="394" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a8" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=13;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="180" y="464" as="sourcePoint" />
-            <mxPoint x="420" y="505" as="targetPoint" />
+            <mxPoint x="475" y="468" as="sourcePoint" />
+            <mxPoint x="715" y="509" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a9" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=13;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="450" y="464" as="sourcePoint" />
-            <mxPoint x="450" y="505" as="targetPoint" />
+            <mxPoint x="745" y="468" as="sourcePoint" />
+            <mxPoint x="745" y="509" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a10" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=13;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="740" y="464" as="sourcePoint" />
-            <mxPoint x="520" y="505" as="targetPoint" />
+            <mxPoint x="1035" y="468" as="sourcePoint" />
+            <mxPoint x="815" y="509" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a14" edge="1" parent="1" source="n9" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;dashed=1;fontSize=11;fontColor=#6B7280;labelBackgroundColor=#ffffff;exitX=0.532;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="汇总后过护栏">
           <mxGeometry relative="1" x="-0.107" as="geometry">
             <Array as="points">
-              <mxPoint x="1020" y="520" />
+              <mxPoint x="1220" y="532" />
             </Array>
-            <mxPoint x="830" y="316" as="sourcePoint" />
-            <mxPoint x="570" y="528" as="targetPoint" />
+            <mxPoint x="1125" y="320" as="sourcePoint" />
+            <mxPoint x="865" y="532" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a11" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="高危才触发">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="450" y="551" as="sourcePoint" />
-            <mxPoint x="450" y="575" as="targetPoint" />
+            <mxPoint x="745" y="555" as="sourcePoint" />
+            <mxPoint x="745" y="579" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="a12" edge="1" parent="1" style="endArrow=block;endSize=6;html=1;strokeWidth=2;strokeColor=#6B7280;fontSize=13;fontColor=#6B7280;labelBackgroundColor=#ffffff;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="450" y="623" as="sourcePoint" />
-            <mxPoint x="450" y="648" as="targetPoint" />
+            <mxPoint x="745" y="627" as="sourcePoint" />
+            <mxPoint x="745" y="652" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wm" parent="1" style="text;html=1;fontSize=18;fontColor=#9CA3AF;opacity=40;align=right;verticalAlign=middle;opacityGroup=1;textOpacity=70;" value="公众号:神的孩子都在歌唱" vertex="1">
-          <mxGeometry height="34" width="179" x="799" y="674" as="geometry" />
+          <mxGeometry height="34" width="179" x="1730" y="640" as="geometry" />
         </mxCell>
         <mxCell id="wm_mid" parent="1" style="text;html=1;fontSize=18;fontColor=#9CA3AF;opacity=40;align=right;verticalAlign=middle;opacityGroup=1;textOpacity=30;rotation=-15;" value="公众号:神的孩子都在歌唱" vertex="1">
-          <mxGeometry height="34" width="179" x="381" y="382" as="geometry" />
+          <mxGeometry height="34" width="179" x="1660" y="521" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
